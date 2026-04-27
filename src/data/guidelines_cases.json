@@ -1,0 +1,204 @@
+﻿{
+  "guidelines": [
+    {
+      "id": 1,
+      "case": "General Fever",
+      "en": "Take Dolo 650 three times a day after food for 3 days.",
+      "hi": "डोलो 650 दिन में तीन बार खाने के बाद तीन दिनों तक लें।",
+      "te": "డొలో 650 రోజుకు మూడు సార్లు ఆహారం తర్వాత మూడు రోజుల పాటు తీసుకోండి.",
+      "extraction": { "med": "Dolo 650", "freq": "1-1-1", "dur": "3 days", "inst": "After food" }
+    },
+    {
+      "id": 2,
+      "case": "Bacterial Infection",
+      "en": "Augmentin 625mg twice daily for 5 days.",
+      "hi": "ऑगमेंटिन 625mg दिन में दो बार 5 दिनों तक।",
+      "te": "ఆగ్మెన్టిన్ 625mg రోజుకు రెండుసార్లు 5 రోజుల పాటు.",
+      "extraction": { "med": "Augmentin 625mg", "freq": "1-0-1", "dur": "5 days", "inst": "" }
+    },
+    {
+      "id": 3,
+      "case": "Acidity",
+      "en": "Pantocid 40mg daily morning before breakfast.",
+      "hi": "पेन्टोसिड 40mg रोजाना सुबह नाश्ते से पहले।",
+      "te": "పాంటోసిడ్ 40mg ప్రతిరోజూ ఉదయం అల్పాహారానికి ముందు.",
+      "extraction": { "med": "Pantocid 40mg", "freq": "1-0-0", "dur": "Ongoing", "inst": "Empty Stomach" }
+    },
+    {
+      "id": 4,
+      "case": "Dry Cough",
+      "en": "Ascoril D syrup 10ml thrice a day.",
+      "hi": "एस्कोरिल डी सिरप 10ml दिन में तीन बार।",
+      "te": "ఆస్కోరిల్ డి సిరప్ 10ml రోజుకు మూడు సార్లు.",
+      "extraction": { "med": "Ascoril D", "dose": "10ml", "freq": "1-1-1", "dur": "5 days", "inst": "" }
+    },
+    {
+      "id": 5,
+      "case": "Diabetes",
+      "en": "Glycomet GP1 once daily after dinner.",
+      "hi": "ग्लाइकोमेट GP1 रात के खाने के बाद दिन में एक बार।",
+      "te": "గ్లైకోమెట్ GP1 రాత్రి భోజనం తర్వాత రోజుకు ఒకసారి.",
+      "extraction": { "med": "Glycomet GP1", "freq": "0-0-1", "dur": "Ongoing", "inst": "After Dinner" }
+    },
+    {
+      "id": 6,
+      "case": "Body Pains",
+      "en": "Zerodol P twice daily for two days.",
+      "hi": "जीरोडोल पी दो दिनों तक दिन में दो बार।",
+      "te": "జీరోడాల్ పి రెండు రోజుల పాటు రోజుకు రెండుసార్లు.",
+      "extraction": { "med": "Zerodol P", "freq": "1-0-1", "dur": "2 days", "inst": "" }
+    },
+    {
+      "id": 7,
+      "case": "Hypertension",
+      "en": "Telma 40 once daily in the morning.",
+      "hi": "टेल्मा 40 रोजाना सुबह एक बार।",
+      "te": "టెల్మా 40 ప్రతిరోజూ ఉదయం ఒకసారి.",
+      "extraction": { "med": "Telma 40", "freq": "1-0-0", "dur": "Ongoing", "inst": "Morning" }
+    },
+    {
+      "id": 8,
+      "case": "Vomiting",
+      "en": "Ondem MD tablet before meals when needed.",
+      "hi": "जरूरत पड़ने पर खाने से पहले ओन्डेम एमडी टैबलेट।",
+      "te": "అవసరమైనప్పుడు భోజనానికి ముందు ఆండెమ్ MD టాబ్లెట్.",
+      "extraction": { "med": "Ondem MD", "freq": "SOS", "dur": "3 days", "inst": "Before food" }
+    },
+    {
+      "id": 9,
+      "case": "Allergy",
+      "en": "Allegra 120mg at night for five days.",
+      "hi": "एलेग्रा 120mg रात में पांच दिनों तक।",
+      "te": "అలెగ్రా 120mg రాత్రి పూట ఐదు రోజుల పాటు.",
+      "extraction": { "med": "Allegra 120mg", "freq": "0-0-1", "dur": "5 days", "inst": "Night" }
+    },
+    {
+      "id": 10,
+      "case": "Vitamin Deficiency",
+      "en": "Neurobion Forte daily one tablet for one month.",
+      "hi": "न्यूरोबियन फोर्ट रोजाना एक टैबलेट एक महीने तक।",
+      "te": "న్యూరోబియన్ ఫోర్టే ప్రతిరోజూ ఒక టాబ్లెట్ ఒక నెల పాటు.",
+      "extraction": { "med": "Neurobion Forte", "freq": "1-0-0", "dur": "30 days", "inst": "" }
+    },
+    {
+      "id": 11,
+      "case": "Asthma",
+      "en": "Foracort 200 inhaler two puffs twice daily.",
+      "hi": "फोराकोर्ट 200 इन्हेलर दिन में दो बार दो पफ।",
+      "te": "ఫోరాకోర్ట్ 200 ఇన్హేలర్ రోజుకు రెండుసార్లు రెండు పఫ్స్.",
+      "extraction": { "med": "Foracort 200", "dose": "2 puffs", "freq": "1-0-1", "dur": "Monthly", "inst": "Inhalation" }
+    },
+    {
+      "id": 12,
+      "case": "Diarrhea",
+      "en": "O2 tablet twice daily after food for three days.",
+      "hi": "O2 टैबलेट खाने के बाद दिन में दो बार तीन दिनों तक।",
+      "te": "O2 టాబ్లెట్ ఆహారం తర్వాత రోజుకు రెండుసార్లు మూడు రోజుల పాటు.",
+      "extraction": { "med": "O2 Tablet", "freq": "1-0-1", "dur": "3 days", "inst": "After food" }
+    },
+    {
+      "id": 13,
+      "case": "Migraine",
+      "en": "Vasograin tablet immediately during headache.",
+      "hi": "सिरदर्द के दौरान वैसोग्रेन टैबलेट तुरंत लें।",
+      "te": "తలనొప్పి సమయంలో వాసోగ్రెయిన్ టాబ్లెట్ వెంటనే తీసుకోండి.",
+      "extraction": { "med": "Vasograin", "freq": "SOS", "dur": "", "inst": "Immediate" }
+    },
+    {
+      "id": 14,
+      "case": "Eye Infection",
+      "en": "Ciplox eye drops two drops four times a day.",
+      "hi": "सिप्लॉक्स आई ड्रॉप्स दिन में चार बार दो बूंदें।",
+      "te": "సిప్లాక్స్ ఐ డ్రాప్స్ రోజుకు నాలుగు సార్లు రెండు చుక్కలు.",
+      "extraction": { "med": "Ciplox Eye Drops", "dose": "2 drops", "freq": "4 times", "dur": "7 days", "inst": "" }
+    },
+    {
+      "id": 15,
+      "case": "Thyroid",
+      "en": "Thyronorm 50mcg daily morning empty stomach.",
+      "hi": "थायरोनॉर्म 50mcg रोजाना सुबह खाली पेट।",
+      "te": "థైరోనార్మ్ 50mcg ప్రతిరోజూ ఉదయం ఖాళీ కడుపుతో.",
+      "extraction": { "med": "Thyronorm 50mcg", "freq": "1-0-0", "dur": "Ongoing", "inst": "Empty Stomach" }
+    },
+    {
+      "id": 16,
+      "case": "Muscle Spasm",
+      "en": "Myospaz tablet twice daily for three days.",
+      "hi": "मायोस्पाज़ टैबलेट दिन में दो बार तीन दिनों तक।",
+      "te": "మయోస్పాజ్ టాబ్లెట్ రోజుకు రెండుసార్లు మూడు రోజుల పాటు.",
+      "extraction": { "med": "Myospaz", "freq": "1-0-1", "dur": "3 days", "inst": "" }
+    },
+    {
+      "id": 17,
+      "case": "Iron Deficiency",
+      "en": "Orofer XT once daily after lunch.",
+      "hi": "ओरोफर एक्सटी दिन में एक बार दोपहर के भोजन के बाद।",
+      "te": "ఒరోఫర్ XT మధ్యాహ్న భోజనం తర్వాత రోజుకు ఒకసారి.",
+      "extraction": { "med": "Orofer XT", "freq": "0-1-0", "dur": "60 days", "inst": "After Lunch" }
+    },
+    {
+      "id": 18,
+      "case": "Mouth Ulcers",
+      "en": "Zytee gel apply on ulcers three times daily.",
+      "hi": "छालों पर दिन में तीन बार ज़ायटी जेल लगाएं।",
+      "te": "నోటి పూతపై రోజుకు మూడు సార్లు జైటీ జెల్ రాయండి.",
+      "extraction": { "med": "Zytee Gel", "freq": "3 times", "dur": "5 days", "inst": "Topical" }
+    },
+    {
+      "id": 19,
+      "case": "Fungal Infection",
+      "en": "Itaspor 100mg daily after dinner for 15 days.",
+      "hi": "इटास्पोर 100mg रात के खाने के बाद 15 दिनों तक।",
+      "te": "ఇటాస్పోర్ 100mg రాత్రి భోజనం తర్వాత 15 రోజుల పాటు.",
+      "extraction": { "med": "Itaspor 100mg", "freq": "0-0-1", "dur": "15 days", "inst": "" }
+    },
+    {
+      "id": 20,
+      "case": "Calcium Supplement",
+      "en": "Shelcal 500 once daily after breakfast.",
+      "hi": "शेलकल 500 रोजाना नाश्ते के बाद एक बार।",
+      "te": "షెల్కల్ 500 అల్పాహారం తర్వాత రోజుకు ఒకసారి.",
+      "extraction": { "med": "Shelcal 500", "freq": "1-0-0", "dur": "30 days", "inst": "" }
+    },
+    {
+      "id": 21,
+      "case": "Constipation",
+      "en": "Cremaffin syrup 15ml at bedtime.",
+      "hi": "सोते समय 15ml क्रीमैफिन सिरप।",
+      "te": "పడుకునే ముందు 15ml క్రీమాఫిన్ సిరప్.",
+      "extraction": { "med": "Cremaffin Syrup", "dose": "15ml", "freq": "0-0-1", "dur": "3 days", "inst": "Bedtime" }
+    },
+    {
+      "id": 22,
+      "case": "Ear Pain",
+      "en": "Otocin ear drops 3 drops twice daily.",
+      "hi": "ओटोसीन ईयर ड्रॉप्स दिन में दो बार 3 बूंदें।",
+      "te": "ఓటోసిన్ ఇయర్ డ్రాప్స్ రోజుకు రెండుసార్లు 3 చుక్కలు.",
+      "extraction": { "med": "Otocin Drops", "dose": "3 drops", "freq": "1-0-1", "dur": "5 days", "inst": "" }
+    },
+    {
+      "id": 23,
+      "case": "Pediatric Fever",
+      "en": "Calpol syrup 5ml every 6 hours.",
+      "hi": "कैलपोल सिरप हर 6 घंटे में 5ml।",
+      "te": "కాల్పోల్ సిరప్ ప్రతి 6 గంటలకు 5ml.",
+      "extraction": { "med": "Calpol Syrup", "dose": "5ml", "freq": "4 times", "dur": "3 days", "inst": "6 hourly" }
+    },
+    {
+      "id": 24,
+      "case": "Skin Rash",
+      "en": "Betnovate C cream apply twice daily.",
+      "hi": "बेटनोवेट सी क्रीम दिन में दो बार लगाएं।",
+      "te": "బెట్నోవేట్ సి క్రీమ్ రోజుకు రెండుసార్లు రాయండి.",
+      "extraction": { "med": "Betnovate C", "freq": "2 times", "dur": "10 days", "inst": "Topical" }
+    },
+    {
+      "id": 25,
+      "case": "Insomnia",
+      "en": "Zolpidem 5mg half an hour before sleep.",
+      "hi": "सोने से आधा घंटा पहले जोल्पीडेम 5mg।",
+      "te": "నిద్రపోయే అరగంట ముందు జోల్పిడెమ్ 5mg.",
+      "extraction": { "med": "Zolpidem 5mg", "freq": "0-0-1", "dur": "SOS", "inst": "Before Sleep" }
+    }
+  ]
+}

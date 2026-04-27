@@ -1,0 +1,356 @@
+[
+  {
+    "type": "frequency",
+    "patterns": [
+      "once daily",
+      "once a day",
+      "od",
+      "q24h",
+      "din mein ek baar",
+      "din me ek bar",
+      "ek bar",
+      "rojuki okasari",
+      "rojuku okasari",
+      "oka sari",
+      "okasari"
+    ],
+    "value": { "m": 1, "a": 0, "n": 0 }
+  },
+  {
+    "type": "frequency",
+    "patterns": [
+      "twice daily",
+      "two times a day",
+      "bid",
+      "q12h",
+      "din mein do baar",
+      "din me do bar",
+      "do bar",
+      "rojuki rendu saarlu",
+      "rojuki rendu sarlu",
+      "rojuku rendu sarlu",
+      "rendu sarlu"
+    ],
+    "value": { "m": 1, "a": 0, "n": 1 }
+  },
+  {
+    "type": "frequency",
+    "patterns": [
+      "thrice daily",
+      "three times a day",
+      "tid",
+      "q8h",
+      "din mein teen baar",
+      "din me teen bar",
+      "teen bar",
+      "rojuki moodu saarlu",
+      "rojuki moodu sarlu",
+      "rojuku moodu sarlu",
+      "moodu sarlu"
+    ],
+    "value": { "m": 1, "a": 1, "n": 1 }
+  },
+  {
+    "type": "frequency",
+    "patterns": [
+      "four times daily",
+      "qid",
+      "q6h",
+      "din mein char baar",
+      "din me chaar bar",
+      "naalugu saarlu",
+      "rojuki nalugu sarlu"
+    ],
+    "value": { "m": 1, "a": 1, "n": 1 }
+  },
+  {
+    "type": "frequency",
+    "patterns": [
+      "every morning",
+      "in the morning",
+      "subah",
+      "morning only",
+      "udayam",
+      "podduna"
+    ],
+    "value": { "m": 1, "a": 0, "n": 0 }
+  },
+  {
+    "type": "frequency",
+    "patterns": [
+      "every night",
+      "at night",
+      "raat ko",
+      "night only",
+      "ratri",
+      "raatri"
+    ],
+    "value": { "m": 0, "a": 0, "n": 1 }
+  },
+  {
+    "type": "frequency",
+    "patterns": [
+      "morning and evening",
+      "morning evening",
+      "subah shaam",
+      "subah aur shaam",
+      "udayam sayantram",
+      "podduna saayantram"
+    ],
+    "value": { "m": 1, "a": 0, "n": 1 }
+  },
+  {
+    "type": "frequency",
+    "patterns": [
+      "afternoon and night",
+      "dopahar raat",
+      "madhyahnam ratri"
+    ],
+    "value": { "m": 0, "a": 1, "n": 1 }
+  },
+
+  {
+    "type": "duration",
+    "patterns": [
+      "1 day",
+      "one day",
+      "1 din",
+      "ek din",
+      "oka roju"
+    ],
+    "value": "1 day"
+  },
+  {
+    "type": "duration",
+    "patterns": [
+      "2 days",
+      "2 din",
+      "do din",
+      "2 rojulu",
+      "rendu rojulu"
+    ],
+    "value": "2 days"
+  },
+  {
+    "type": "duration",
+    "patterns": [
+      "3 days",
+      "3 din",
+      "teen din",
+      "3 rojulu",
+      "moodu rojulu"
+    ],
+    "value": "3 days"
+  },
+  {
+    "type": "duration",
+    "patterns": [
+      "5 days",
+      "5 din",
+      "paanch din",
+      "aidu rojulu"
+    ],
+    "value": "5 days"
+  },
+  {
+    "type": "duration",
+    "patterns": [
+      "7 days",
+      "7 din",
+      "saat din",
+      "7 rojulu",
+      "edu rojulu"
+    ],
+    "value": "7 days"
+  },
+  {
+    "type": "duration",
+    "patterns": [
+      "10 days",
+      "10 din",
+      "das din",
+      "padi rojulu"
+    ],
+    "value": "10 days"
+  },
+  {
+    "type": "duration",
+    "patterns": [
+      "14 days",
+      "2 weeks",
+      "2 week",
+      "14 din",
+      "do hafte",
+      "rendu vaaralu"
+    ],
+    "value": "14 days"
+  },
+  {
+    "type": "duration",
+    "patterns": [
+      "21 days",
+      "3 weeks",
+      "3 week",
+      "21 din",
+      "teen hafte",
+      "moodu vaaralu"
+    ],
+    "value": "21 days"
+  },
+  {
+    "type": "duration",
+    "patterns": [
+      "30 days",
+      "1 month",
+      "one month",
+      "1 mahina",
+      "ek mahina",
+      "1 nela"
+    ],
+    "value": "30 days"
+  },
+
+  {
+    "type": "instruction",
+    "patterns": [
+      "before food",
+      "before meal",
+      "khane se pehle",
+      "bhojanam mundu",
+      "tinte mundu"
+    ],
+    "value": "Before food"
+  },
+  {
+    "type": "instruction",
+    "patterns": [
+      "after food",
+      "after meal",
+      "khane ke baad",
+      "bhojanam tarvata",
+      "tinna tarvata"
+    ],
+    "value": "After food"
+  },
+  {
+    "type": "instruction",
+    "patterns": [
+      "with food",
+      "with meal",
+      "khane ke saath",
+      "bhojanamto"
+    ],
+    "value": "With food"
+  },
+  {
+    "type": "instruction",
+    "patterns": [
+      "empty stomach",
+      "before breakfast",
+      "khaali pet",
+      "paragadupuna"
+    ],
+    "value": "Empty stomach"
+  },
+  {
+    "type": "instruction",
+    "patterns": [
+      "bedtime",
+      "at bedtime",
+      "sone se pehle",
+      "padukune mundu"
+    ],
+    "value": "Bedtime"
+  },
+  {
+    "type": "instruction",
+    "patterns": [
+      "sos",
+      "if needed",
+      "as needed",
+      "jab zaroorat ho",
+      "avasaramaithe"
+    ],
+    "value": "SOS"
+  },
+  {
+    "type": "instruction",
+    "patterns": [
+      "if fever",
+      "for fever",
+      "bukhar mein",
+      "jvaram unte"
+    ],
+    "value": "If fever"
+  },
+  {
+    "type": "instruction",
+    "patterns": [
+      "apply locally",
+      "local application",
+      "bahar lagana",
+      "paina rayandi"
+    ],
+    "value": "Apply locally"
+  },
+  {
+    "type": "instruction",
+    "patterns": [
+      "avoid alcohol",
+      "no alcohol",
+      "sharab mat lo",
+      "alcohol vaddu"
+    ],
+    "value": "Avoid alcohol"
+  },
+  {
+    "type": "instruction",
+    "patterns": [
+      "drink plenty of water",
+      "hydrate well",
+      "zyada paani piyo",
+      "ekkuga neellu tagandi"
+    ],
+    "value": "Hydrate well"
+  },
+  {
+    "type": "instruction",
+    "patterns": [
+      "do not stop suddenly",
+      "continue course",
+      "course complete karo",
+      "course complete cheyandi"
+    ],
+    "value": "Complete full course"
+  },
+  {
+    "type": "instruction",
+    "patterns": [
+      "avoid driving",
+      "do not drive",
+      "gaadi mat chalana",
+      "driving cheyyakandi"
+    ],
+    "value": "Avoid driving"
+  },
+  {
+    "type": "instruction",
+    "patterns": [
+      "shake well before use",
+      "shake before use",
+      "use se pehle hilaye",
+      "vadadaniki mundu baaga kalapandi"
+    ],
+    "value": "Shake well before use"
+  },
+  {
+    "type": "instruction",
+    "patterns": [
+      "do not crush",
+      "swallow whole",
+      "na chabaye",
+      "mottam mingandi"
+    ],
+    "value": "Swallow whole"
+  }
+]
